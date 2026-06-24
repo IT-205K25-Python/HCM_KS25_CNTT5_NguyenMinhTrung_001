@@ -18,11 +18,11 @@ def main():
             case '1':
                 pm.show_all()
             case '2':
-               pm.players.append(pm.add_players())
+                pm.players.append(pm.add_players())
             case '3':
-                pass
+                pm.update_players()
             case '4':
-                pass
+                pm.delete_player()
             case '5':
                 pass
             case '6':

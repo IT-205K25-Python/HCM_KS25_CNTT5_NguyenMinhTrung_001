@@ -29,3 +29,12 @@ class Player:
         else:
             return "Ngôi sao"
         
+    def update_player(self, speed_score, technique_score, goal_score):
+        self.speed_score = speed_score
+        self.technique_score = technique_score
+        self.goal_score = goal_score
+        
+        self.__average_score = self.calculate_average()
+        self.__performance_type = self.classify_performance()
+
+        
