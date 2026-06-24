@@ -58,7 +58,7 @@ def update_player(player_list):
                     continue
                 break
             
-        player_list[index].update_student(speed_score, technique_score, goal_score)
+        player_list[index].update_player(speed_score, technique_score, goal_score)
         
     else:
         print("Không tìm thấy cầu thủ cần cập nhật")

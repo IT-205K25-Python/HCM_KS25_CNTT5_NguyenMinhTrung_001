@@ -4,6 +4,7 @@ from feature1_add_palyer import add_player
 from feature2_show_all import show_all
 from feature3_update_player import update_player
 from feature4_delete_player import delete_player
+from feature5_search_player import search_player
 
 class PlayerManager:
     def __init__(self):
@@ -26,6 +27,6 @@ class PlayerManager:
         delete_player(self.players)
         
     def search_player(self):
-        pass
+        search_player(self.players)
         
     

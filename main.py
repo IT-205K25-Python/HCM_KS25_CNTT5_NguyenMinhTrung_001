@@ -24,7 +24,7 @@ def main():
             case '4':
                 pm.delete_player()
             case '5':
-                pass
+                pm.search_player()
             case '6':
                 print("Cảm ơn bạn đã sử dụng chương trình quản lý cầu thủ bóng đá")
                 break
